@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --text: #0f1419;
+  --muted: #5c6b7a;
+  --border: #e1e8ed;
+  --accent: #ff9900;
+  --accent-dim: rgba(255, 153, 0, 0.15);
+}
+
+.dark {
+  --bg: #0b0f14;
+  --panel: #161d26;
+  --text: #e8eef4;
+  --muted: #8c9bab;
+  --border: #232f3e;
+  --accent: #ff9900;
+  --accent-dim: rgba(255, 153, 0, 0.12);
+}
+
+body {
+  @apply antialiased;
+  background: var(--bg);
+  color: var(--text);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
